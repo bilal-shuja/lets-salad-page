@@ -1,4 +1,43 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Let's Salad
+
+Modern Next.js frontend with **App Router**, **TypeScript**, **Tailwind CSS**, **Lucide React**, **Framer Motion**, and **tsParticles**. Futuristic UI with glassmorphism.
+
+## Stack
+
+- **Next.js** (latest) – App Router
+- **TypeScript**
+- **Tailwind CSS** v4
+- **Lucide React** – icons
+- **Framer Motion** – animations
+- **@tsparticles/react** + **@tsparticles/slim** – particle background
+- **ESLint** + **Prettier**
+
+## Project structure
+
+```
+src/
+├── app/                 # App Router (layout, page, globals.css)
+├── components/
+│   ├── layout/          # Header, Footer, etc.
+│   ├── ui/              # Reusable UI (GlassCard, etc.)
+│   └── ParticleBackground/
+├── lib/
+│   └── utils.ts         # cn() and helpers
+```
+
+Imports use the **`@/`** alias (e.g. `@/components/ui`, `@/lib/utils`).
+
+## Scripts
+
+| Command        | Description              |
+|----------------|--------------------------|
+| `npm run dev`  | Start dev server         |
+| `npm run build`| Production build         |
+| `npm run start`| Start production server  |
+| `npm run lint` | Run ESLint               |
+| `npm run lint:fix` | ESLint with auto-fix |
+| `npm run format`    | Format with Prettier |
+| `npm run format:check` | Check formatting    |
 
 ## Getting Started
 
